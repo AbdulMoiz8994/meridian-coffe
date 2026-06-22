@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Cafe exterior">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8eb4c9"/>
+      <stop offset="100%" stop-color="#d4c4b0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+  <rect x="0" y="700" width="1600" height="300" fill="#6b5a4d"/>
+  <rect x="350" y="320" width="900" height="420" fill="#3d2a20"/>
+  <rect x="430" y="400" width="740" height="220" fill="#f0e6d8" opacity="0.85"/>
+  <rect x="720" y="560" width="180" height="180" fill="#2a1b15"/>
+  <rect x="520" y="180" width="560" height="90" fill="#2a1b15"/>
+  <text x="800" y="250" text-anchor="middle" fill="#e6ded3" font-family="Georgia, serif" font-size="48">MERIDIAN COFFEE CO.</text>
+</svg>

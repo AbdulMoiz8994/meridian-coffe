@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from '@/components/ui/dialog';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import interiorPhoto from '@assets/image_1782083728475.png';
+import interiorPhoto from '@assets/image_1782083728475.svg';
 
 export function NewsletterPopup() {
   const [isOpen, setIsOpen] = useState(false);

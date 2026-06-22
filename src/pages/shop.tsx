@@ -2,20 +2,21 @@ import React, { useState } from 'react';
 import { useCart } from '@/lib/cart-context';
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
+import { publicAsset } from '@/lib/public-asset';
 
 const ALL_PRODUCTS = [
-  { id: '1', name: 'Ethiopian Yirgacheffe', category: 'single-origin', roastLevel: 'Light', region: 'Africa', notes: 'Jasmine, Bergamot, Blueberry', price: 21.00, image: '/images/bag-ethiopia.png' },
-  { id: '2', name: 'Colombia Huila', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Milk Chocolate, Caramel, Orange', price: 19.50, image: '/images/bag-colombia.png' },
-  { id: '3', name: 'Guatemala Antigua', category: 'single-origin', roastLevel: 'Medium-Dark', region: 'Americas', notes: 'Cocoa, Almond, Green Apple', price: 20.00, image: '/images/bag-guatemala.png' },
-  { id: '4', name: 'Brazil Cerrado', category: 'single-origin', roastLevel: 'Dark', region: 'Americas', notes: 'Dark Chocolate, Walnut, Molasses', price: 18.50, image: '/images/bag-brazil.png' },
-  { id: '5', name: 'Sumatra Mandheling', category: 'single-origin', roastLevel: 'Dark', region: 'Asia-Pacific', notes: 'Earthy, Cedar, Dark Berry', price: 22.00, image: '/images/bag-sumatra.png' },
-  { id: '6', name: 'Kenya AA', category: 'single-origin', roastLevel: 'Medium', region: 'Africa', notes: 'Blackberry, Grapefruit, Winey', price: 24.00, image: '/images/bag-kenya.png' },
-  { id: '7', name: 'Costa Rica Supremo', category: 'single-origin', roastLevel: 'Light', region: 'Americas', notes: 'Honey, Citrus, Milk Chocolate', price: 23.00, image: '/images/bag-costarica.png' },
-  { id: '8', name: 'Peru Honey Process', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Vanilla, Peach, Floral', price: 21.50, image: '/images/bag-peru.png' },
-  { id: '9', name: 'House Blend The Meridian', category: 'blends', roastLevel: 'Medium', region: 'Blend', notes: 'Praline, Red Apple, Cocoa', price: 18.00, image: '/images/bag-houseblend.png' },
-  { id: '10', name: 'Espresso Roast Midnight', category: 'blends', roastLevel: 'Dark', region: 'Blend', notes: 'Dark Chocolate, Caramel, Heavy Body', price: 19.00, image: '/images/bag-espresso.png' },
-  { id: '11', name: 'Decaf Swiss Water Colombia', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Graham Cracker, Cherry, Chocolate', price: 20.50, image: '/images/bag-decaf.png' },
-  { id: '12', name: 'Breakfast Blend Light', category: 'blends', roastLevel: 'Light', region: 'Blend', notes: 'Lemon, Milk Chocolate, Almond', price: 17.50, image: 'https://placehold.co/400x600/e6ded3/382d25?text=Breakfast+Blend' },
+  { id: '1', name: 'Ethiopian Yirgacheffe', category: 'single-origin', roastLevel: 'Light', region: 'Africa', notes: 'Jasmine, Bergamot, Blueberry', price: 21.00, image: publicAsset('/images/bag-ethiopia.svg') },
+  { id: '2', name: 'Colombia Huila', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Milk Chocolate, Caramel, Orange', price: 19.50, image: publicAsset('/images/bag-colombia.svg') },
+  { id: '3', name: 'Guatemala Antigua', category: 'single-origin', roastLevel: 'Medium-Dark', region: 'Americas', notes: 'Cocoa, Almond, Green Apple', price: 20.00, image: publicAsset('/images/bag-guatemala.svg') },
+  { id: '4', name: 'Brazil Cerrado', category: 'single-origin', roastLevel: 'Dark', region: 'Americas', notes: 'Dark Chocolate, Walnut, Molasses', price: 18.50, image: publicAsset('/images/bag-brazil.svg') },
+  { id: '5', name: 'Sumatra Mandheling', category: 'single-origin', roastLevel: 'Dark', region: 'Asia-Pacific', notes: 'Earthy, Cedar, Dark Berry', price: 22.00, image: publicAsset('/images/bag-sumatra.svg') },
+  { id: '6', name: 'Kenya AA', category: 'single-origin', roastLevel: 'Medium', region: 'Africa', notes: 'Blackberry, Grapefruit, Winey', price: 24.00, image: publicAsset('/images/bag-kenya.svg') },
+  { id: '7', name: 'Costa Rica Supremo', category: 'single-origin', roastLevel: 'Light', region: 'Americas', notes: 'Honey, Citrus, Milk Chocolate', price: 23.00, image: publicAsset('/images/bag-costarica.svg') },
+  { id: '8', name: 'Peru Honey Process', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Vanilla, Peach, Floral', price: 21.50, image: publicAsset('/images/bag-peru.svg') },
+  { id: '9', name: 'House Blend The Meridian', category: 'blends', roastLevel: 'Medium', region: 'Blend', notes: 'Praline, Red Apple, Cocoa', price: 18.00, image: publicAsset('/images/bag-houseblend.svg') },
+  { id: '10', name: 'Espresso Roast Midnight', category: 'blends', roastLevel: 'Dark', region: 'Blend', notes: 'Dark Chocolate, Caramel, Heavy Body', price: 19.00, image: publicAsset('/images/bag-espresso.svg') },
+  { id: '11', name: 'Decaf Swiss Water Colombia', category: 'single-origin', roastLevel: 'Medium', region: 'Americas', notes: 'Graham Cracker, Cherry, Chocolate', price: 20.50, image: publicAsset('/images/bag-decaf.svg') },
+  { id: '12', name: 'Breakfast Blend Light', category: 'blends', roastLevel: 'Light', region: 'Blend', notes: 'Lemon, Milk Chocolate, Almond', price: 17.50, image: publicAsset('/images/bag-houseblend.svg') },
 ];
 
 export default function Shop() {

@@ -1,9 +1,9 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import cafeInterior from '@assets/image_1782083728475.png';
-import cafeExterior from '@assets/image_1782083689953.png';
-import cafeBar from '@assets/image_1782083747735.png';
-import worldMap from '/images/world-map.png';
+import cafeInterior from '@assets/image_1782083728475.svg';
+import cafeExterior from '@assets/image_1782083689953.svg';
+import cafeBar from '@assets/image_1782083747735.svg';
+import { publicAsset } from '@/lib/public-asset';
 
 export default function About() {
   return (
@@ -73,9 +73,7 @@ export default function About() {
           </div>
           
           <div className="relative w-full aspect-[2/1] md:aspect-[21/9] rounded-xl overflow-hidden shadow-2xl">
-            <img src={worldMap} alt="Coffee Origins Map" className="w-full h-full object-cover" onError={(e) => {
-               (e.target as HTMLImageElement).src = 'https://placehold.co/1200x600/2a1b15/e6ded3?text=Global+Origins';
-            }} />
+            <img src={publicAsset('/images/world-map.svg')} alt="Coffee Origins Map" className="w-full h-full object-cover" />
           </div>
         </div>
       </section>

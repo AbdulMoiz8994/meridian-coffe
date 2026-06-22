@@ -2,7 +2,7 @@ import React from 'react';
 import { Link, useLocation } from 'wouter';
 import { ShoppingBag, Menu, X } from 'lucide-react';
 import { useCart } from '@/lib/cart-context';
-import logoUrl from '@assets/image_1782083772508.png';
+import logoUrl from '@assets/image_1782083772508.svg';
 import { Button } from '@/components/ui/button';
 
 export function Header() {

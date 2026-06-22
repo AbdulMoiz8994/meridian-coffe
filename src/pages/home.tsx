@@ -3,17 +3,18 @@ import { motion } from 'framer-motion';
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { useCart } from '@/lib/cart-context';
-import heroBg from '@assets/image_1782083728475.png'; // Interior cafe
-import cafeExterior from '@assets/image_1782083689953.png';
+import heroBg from '@assets/image_1782083728475.svg'; // Interior cafe
+import cafeExterior from '@assets/image_1782083689953.svg';
+import { publicAsset } from '@/lib/public-asset';
 import { Star } from 'lucide-react';
 
 const FEATURED_COFFEES = [
-  { id: '1', name: 'Ethiopian Yirgacheffe', roast: 'Light Roast', notes: 'Jasmine, Bergamot, Blueberry', price: 21.00, image: '/images/bag-ethiopia.png' },
-  { id: '2', name: 'Colombia Huila', roast: 'Medium Roast', notes: 'Milk Chocolate, Caramel, Orange', price: 19.50, image: '/images/bag-colombia.png' },
-  { id: '3', name: 'Guatemala Antigua', roast: 'Medium-Dark', notes: 'Cocoa, Almond, Green Apple', price: 20.00, image: '/images/bag-guatemala.png' },
-  { id: '4', name: 'Brazil Cerrado', roast: 'Dark Roast', notes: 'Dark Chocolate, Walnut, Molasses', price: 18.50, image: '/images/bag-brazil.png' },
-  { id: '5', name: 'Sumatra Mandheling', roast: 'Dark Roast', notes: 'Earthy, Cedar, Dark Berry', price: 22.00, image: '/images/bag-sumatra.png' },
-  { id: '6', name: 'Kenya AA', roast: 'Medium Roast', notes: 'Blackberry, Grapefruit, Winey', price: 24.00, image: '/images/bag-kenya.png' },
+  { id: '1', name: 'Ethiopian Yirgacheffe', roast: 'Light Roast', notes: 'Jasmine, Bergamot, Blueberry', price: 21.00, image: publicAsset('/images/bag-ethiopia.svg') },
+  { id: '2', name: 'Colombia Huila', roast: 'Medium Roast', notes: 'Milk Chocolate, Caramel, Orange', price: 19.50, image: publicAsset('/images/bag-colombia.svg') },
+  { id: '3', name: 'Guatemala Antigua', roast: 'Medium-Dark', notes: 'Cocoa, Almond, Green Apple', price: 20.00, image: publicAsset('/images/bag-guatemala.svg') },
+  { id: '4', name: 'Brazil Cerrado', roast: 'Dark Roast', notes: 'Dark Chocolate, Walnut, Molasses', price: 18.50, image: publicAsset('/images/bag-brazil.svg') },
+  { id: '5', name: 'Sumatra Mandheling', roast: 'Dark Roast', notes: 'Earthy, Cedar, Dark Berry', price: 22.00, image: publicAsset('/images/bag-sumatra.svg') },
+  { id: '6', name: 'Kenya AA', roast: 'Medium Roast', notes: 'Blackberry, Grapefruit, Winey', price: 24.00, image: publicAsset('/images/bag-kenya.svg') },
 ];
 
 const REVIEWS = [

@@ -1,0 +1,7 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 600' role='img' aria-label='Sumatra coffee bag'>
+  <rect width='400' height='600' fill='#e6ded3'/>
+  <rect x='95' y='70' width='210' height='460' rx='18' fill='#382d25'/>
+  <rect x='115' y='120' width='170' height='220' rx='8' fill='#c49a6c' opacity='0.35'/>
+  <text x='200' y='390' text-anchor='middle' fill='#e6ded3' font-family='Georgia, serif' font-size='22'>Sumatra</text>
+  <text x='200' y='425' text-anchor='middle' fill='#d4a574' font-family='Georgia, serif' font-size='14'>Meridian Coffee Co.</text>
+</svg>

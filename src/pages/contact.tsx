@@ -3,7 +3,7 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Textarea } from '@/components/ui/textarea';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
-import cafeExterior from '@assets/image_1782083689953.png';
+import cafeExterior from '@assets/image_1782083689953.svg';
 
 export default function Contact() {
   return (

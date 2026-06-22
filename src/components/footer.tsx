@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'wouter';
-import logoUrl from '@assets/image_1782083772508.png';
+import logoUrl from '@assets/image_1782083772508.svg';
 import { FaInstagram, FaFacebook, FaTwitter } from 'react-icons/fa';
 
 export function Footer() {

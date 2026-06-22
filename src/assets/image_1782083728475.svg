@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="Cafe interior">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a1b15"/>
+      <stop offset="100%" stop-color="#5c3d2e"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#d4a574" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#2a1b15" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <rect width="1600" height="1000" fill="url(#glow)"/>
+  <rect x="120" y="620" width="1360" height="280" fill="#1a120e"/>
+  <rect x="180" y="500" width="220" height="120" rx="8" fill="#3d2a20"/>
+  <rect x="460" y="500" width="220" height="120" rx="8" fill="#3d2a20"/>
+  <rect x="740" y="500" width="220" height="120" rx="8" fill="#3d2a20"/>
+  <rect x="1020" y="500" width="220" height="120" rx="8" fill="#3d2a20"/>
+  <circle cx="800" cy="300" r="90" fill="#c49a6c" opacity="0.35"/>
+  <text x="800" y="920" text-anchor="middle" fill="#e6ded3" font-family="Georgia, serif" font-size="42">Meridian Cafe Interior</text>
+</svg>

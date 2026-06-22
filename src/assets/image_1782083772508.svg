@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Meridian Coffee Co. logo">
+  <circle cx="128" cy="128" r="120" fill="#382d25"/>
+  <circle cx="128" cy="128" r="96" fill="#e6ded3"/>
+  <path d="M88 170c0-44 18-74 40-74s40 30 40 74" fill="none" stroke="#382d25" stroke-width="14" stroke-linecap="round"/>
+  <ellipse cx="128" cy="96" rx="52" ry="18" fill="#c49a6c"/>
+  <path d="M76 96h104" stroke="#382d25" stroke-width="8" stroke-linecap="round"/>
+</svg>

@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Button } from '@/components/ui/button';
 import { Check, Coffee } from 'lucide-react';
 import { useCart } from '@/lib/cart-context';
+import { publicAsset } from '@/lib/public-asset';
 
 export default function CoffeeClub() {
   const { addItem } = useCart();
@@ -43,7 +44,7 @@ export default function CoffeeClub() {
       name: `${tierName} Subscription`,
       price: basePrice,
       quantity: 1,
-      image: '/images/bag-houseblend.png',
+      image: publicAsset('/images/bag-houseblend.svg'),
       roast: `${frequency} • ${size} • ${grind}`
     });
   };
